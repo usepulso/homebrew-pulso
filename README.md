@@ -1,16 +1,12 @@
 # homebrew-pulso
 
-Homebrew tap for Pulso tools.
+This Homebrew tap installed the companion of the earlier Pulso. That version is no longer offered, and this tap gets no more updates.
 
-## Install
+The new Pulso is not released yet. Join the waiting list at [runpulso.com](https://runpulso.com).
 
-```bash
-brew tap usepulso/pulso
-brew install pulso-companion
-```
-
-## Update
+If you installed the old companion, you can remove it with:
 
 ```bash
-brew upgrade pulso-companion
+brew uninstall pulso-companion
+brew untap usepulso/pulso
 ```
